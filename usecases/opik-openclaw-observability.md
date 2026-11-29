@@ -41,13 +41,19 @@ Rank workflows by token and cost usage in this Opik data from the last 24 hours.
 
 ## How to Set It Up
 
-1. Install plugin:
+1. Install the plugin on the machine that runs the Gateway.
 
 ```bash
 openclaw plugins install @opik/opik-openclaw
 ```
 
-2. Configure:
+If OpenClaw reports that the plugin requires capability consent, review the requested access. If you approve it, repeat the install with the same package and the consent flag.
+
+```bash
+openclaw plugins install @opik/opik-openclaw --accept-capabilities
+```
+
+2. Once the install succeeds, configure the plugin.
 
 ```bash
 openclaw opik configure
