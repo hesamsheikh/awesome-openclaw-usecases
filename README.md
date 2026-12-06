@@ -97,6 +97,7 @@ Solving the bottleneck of OpenClaw adaptation: Not ~~skills~~, but finding **way
 | Name | Description |
 |------|-------------|
 | [Polymarket Autopilot](usecases/polymarket-autopilot.md) | Automated paper trading on prediction markets with backtesting, strategy analysis, and daily performance reports. |
+| [SEC EDGAR Filings MCP](https://www.mcpstamp.com/free-servers/sec-edgar-filings-10k-8k-mcp/) | Query live SEC 10-K, 8-K, Form 4, and XBRL financial disclosures directly inside agent workflows without an API key. |
 
 ## 🤝 Contributing
 
