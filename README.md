@@ -97,6 +97,7 @@ Solving the bottleneck of OpenClaw adaptation: Not ~~skills~~, but finding **way
 | Name | Description |
 |------|-------------|
 | [Polymarket Autopilot](usecases/polymarket-autopilot.md) | Automated paper trading on prediction markets with backtesting, strategy analysis, and daily performance reports. |
+| [China OTC Fund Portfolio & 0%-Fee Guard](usecases/china-otc-fund-portfolio-guard.md) | Read-only China OTC mutual fund diagnostics, <7-day 1.5% redemption-fee alerts, and human-confirmed 0%-fee wallet subscriptions via Tonghuashun iFund. |
 
 ## 🤝 Contributing
 
