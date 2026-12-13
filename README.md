@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img width="1500" height="500" alt="Image" src="https://github.com/user-attachments/assets/4ae57dfb-4f18-4677-9136-43bf93017250" />
@@ -52,6 +53,7 @@ Solving the bottleneck of OpenClaw adaptation: Not ~~skills~~, but finding **way
 |------|-------------|
 | [n8n Workflow Orchestration](usecases/n8n-workflow-orchestration.md) | Delegate API calls to n8n workflows via webhooks — the agent never touches credentials, and every integration is visual and lockable. |
 | [Self-Healing Home Server](usecases/self-healing-home-server.md) | Run an always-on infrastructure agent with SSH access, automated cron jobs, and self-healing capabilities across your home network. |
+| [Bounded SEO & AI Search (AEO) Site Auditor](usecases/bounded-seo-aeo-auditor.md) | Run scheduled read-only checks on `robots.txt` AI crawler permissions (`GPTBot`, `PerplexityBot`, `ClaudeBot`) and catch duplicate JSON-LD keys before deploys. |
 
 ## Productivity
 
