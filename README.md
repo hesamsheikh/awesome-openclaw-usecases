@@ -91,6 +91,7 @@ Solving the bottleneck of OpenClaw adaptation: Not ~~skills~~, but finding **way
 | [arXiv Paper Reader](usecases/arxiv-paper-reader.md) | Read and analyze arXiv papers conversationally — fetch by ID, browse sections, compare abstracts, and get AI summaries. |
 | [LaTeX Paper Writing](usecases/latex-paper-writing.md) | Write and compile LaTeX papers conversationally with instant PDF preview — no local TeX installation needed. |
 | [HF Papers Research Discovery](usecases/hf-papers-research-discovery.md) | Discover trending ML papers on Hugging Face, triage by upvotes, and deep-read via arXiv — all conversationally. |
+| [Deterministic Ziwei Doushu & Yangzhai Assistant](usecases/deterministic-ziwei-doushu-yangzhai.md) | Eliminate LLM lunisolar calendar and Ziwei Doushu charting hallucinations using a deterministic local Skill & zero-dependency STDIO MCP server. |
 
 ## Finance & Trading
 
