@@ -45,6 +45,7 @@ Solving the bottleneck of OpenClaw adaptation: Not ~~skills~~, but finding **way
 | [Autonomous Game Dev Pipeline](usecases/autonomous-game-dev-pipeline.md) | Full lifecycle management of educational game development: from backlog selection to implementation, registration, documentation, and git commit. Enforces "Bugs First" policy. |
 | [Podcast Production Pipeline](usecases/podcast-production-pipeline.md) | Automate the full podcast workflow — guest research, episode outlines, show notes, and social media promo — from topic to publish-ready assets. |
 | [AI Video Editing via Chat](usecases/ai-video-editing.md) | Edit videos by describing changes in natural language — trim, merge, add music, subtitles, color grade, crop to vertical. No timeline, no GUI. |
+| [Music Release & Mastering Auditor](usecases/music-release-mastering-auditor.md) | Run automated pre-release LUFS mastering checks, Fake-FLAC detection, distributor cover art validation, DistroKid royalty CSV audits, and `.ics` release rollout plans via Bump Tools MCP. |
 
 ## Infrastructure & DevOps
 
